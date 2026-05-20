@@ -1,0 +1,6 @@
+{
+  "name": "Remix: Sistem Konversi Nilai Mahasiswa",
+  "description": "Aplikasi konversi nilai mahasiswa dengan integrasi login & repo GitHub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
